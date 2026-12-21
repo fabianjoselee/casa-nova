@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tienda online: descubre productos, agrégalos al carrito y realiza tu pedido por WhatsApp.">
+  <title>Casa Nova | Tienda online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#inicio"><span class="logo-mark">N</span><span id="storeName">CASA NOVA</span></a>
+  <nav class="desktop-nav"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+  <button class="cart-trigger" id="openCart" aria-label="Abrir carrito">Carrito <span id="cartCount">0</span></button>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-copy"><span class="eyebrow">COMPRA FÁCIL · ATENCIÓN PERSONALIZADA</span><h1>Detalles que hacen<br><em>especial cada día.</em></h1><p>Explora nuestra selección, encuentra tus favoritos y realiza tu pedido de manera sencilla.</p><a class="primary-btn" href="#catalogo">Explorar productos <span>↗</span></a><div class="hero-note"><span class="note-dot"></span> Atención directa por WhatsApp</div></div>
+    <div class="hero-visual"><div class="visual-card visual-card-back"></div><div class="visual-card visual-card-front"><div class="visual-sun"></div><span>ELIGE ALGO<br><b>ESPECIAL</b></span><small>CURATED FOR YOU</small></div><div class="floating-tag">NUEVA<br>COLECCIÓN ✦</div></div>
+  </section>
+  <section class="trust-strip"><div>✦ Productos seleccionados</div><div>♡ Atención personalizada</div><div>↗ Pedidos sencillos</div></section>
+  <section class="catalog section" id="catalogo">
+    <div class="section-heading"><div><span class="eyebrow">DESCUBRE NUESTRA TIENDA</span><h2>Encuentra tus favoritos</h2></div><p>Una selección pensada para ti.</p></div>
+    <div class="toolbar"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar productos..." aria-label="Buscar productos"></label><div class="filters" id="categoryFilters"></div><select id="sortSelect" aria-label="Ordenar productos"><option value="featured">Destacados</option><option value="low">Menor precio</option><option value="high">Mayor precio</option><option value="name">Nombre A-Z</option></select></div>
+    <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    <p class="empty-state hidden" id="emptyState">No encontramos productos con esa búsqueda.</p>
+  </section>
+  <section class="banner section" id="nosotros"><div><span class="eyebrow">COMPRA CON CONFIANZA</span><h2>Tu próxima compra<br>comienza aquí.</h2><p>¿Tienes alguna consulta? Escríbenos. Te ayudaremos a elegir y coordinaremos los detalles de tu pedido.</p><a class="light-btn" href="#contacto">Conócenos <span>↗</span></a></div><div class="banner-art"><span>✳</span><small>HECHO PARA<br>DISFRUTAR</small></div></section>
+  <section class="contact section" id="contacto"><span class="eyebrow">¿NECESITAS AYUDA?</span><h2>Hablemos de tu pedido.</h2><p>Estamos para ayudarte con disponibilidad, detalles y entregas.</p><button class="primary-btn" id="contactWhatsApp">Escribir por WhatsApp ↗</button></section>
+</main>
+<footer><a class="logo footer-logo" href="#inicio"><span class="logo-mark">N</span><span id="footerStoreName">CASA NOVA</span></a><span>© <span id="year"></span> <span id="footerName">Casa Nova</span>. Todos los derechos reservados.</span><span>Diseñado para comprar fácil.</span></footer>
+<div class="overlay hidden" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras" aria-hidden="true">
+  <div class="drawer-head"><div><span class="eyebrow">TU SELECCIÓN</span><h2>Tu carrito</h2></div><button class="icon-btn" id="closeCart" aria-label="Cerrar carrito">×</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="drawer-bottom"><div class="total-line"><span>Total estimado</span><strong id="cartTotal">S/ 0.00</strong></div><p class="checkout-note">El pedido se enviará por WhatsApp para confirmar disponibilidad, entrega y pago.</p><button class="primary-btn checkout-btn" id="checkoutBtn">Continuar por WhatsApp ↗</button><button class="text-btn" id="clearCart">Vaciar carrito</button></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/products.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/app.js"></script>
+</body></html>
