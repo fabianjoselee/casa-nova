@@ -30,6 +30,55 @@
   </section>
   <section class="banner section" id="nosotros"><div><span class="eyebrow">COMPRA CON CONFIANZA</span><h2>Tu próxima compra<br>comienza aquí.</h2><p>¿Tienes alguna consulta? Escríbenos. Te ayudaremos a elegir y coordinaremos los detalles de tu pedido.</p><a class="light-btn" href="#contacto">Conócenos <span>↗</span></a></div><div class="banner-art"><span>✳</span><small>HECHO PARA<br>DISFRUTAR</small></div></section>
   <section class="contact section" id="contacto"><span class="eyebrow">¿NECESITAS AYUDA?</span><h2>Hablemos de tu pedido.</h2><p>Estamos para ayudarte con disponibilidad, detalles y entregas.</p><button class="primary-btn" id="contactWhatsApp">Escribir por WhatsApp ↗</button></section>
+  <section class="crud-section" id="registros">
+  <div class="crud-header">
+    <span class="eyebrow">PANEL DE ADMINISTRACIÓN</span>
+    <h2>Gestión de Registros</h2>
+    <p>Agrega, edita o elimina registros guardados localmente en tu navegador.</p>
+  </div>
+
+  <div class="crud-grid">
+    <!-- FORMULARIO -->
+    <div class="crud-card">
+      <h3 id="titulo-form">Agregar nuevo registro</h3>
+      <form id="formulario-crud" class="crud-form">
+        <input type="hidden" id="edit-id">
+
+        <div class="crud-field">
+          <label for="nombre">Nombre / Título</label>
+          <input type="text" id="nombre" placeholder="Ej: Fabian" required>
+        </div>
+
+        <div class="crud-field">
+          <label for="detalle">Detalle / Correo</label>
+          <input type="text" id="detalle" placeholder="Ej: correo@ejemplo.com" required>
+        </div>
+
+        <div class="crud-actions-form">
+          <button type="submit" id="btn-guardar" class="crud-btn-primary">Guardar</button>
+          <button type="button" id="btn-cancelar" class="crud-btn-secondary hidden" onclick="cancelarEdicion()">Cancelar</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- TABLA -->
+    <div class="crud-card crud-table-wrap">
+      <table class="crud-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Nombre</th>
+            <th>Detalle</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-datos">
+          <!-- Filas generadas por crud.js -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
 </main>
 <footer><a class="logo footer-logo" href="#inicio"><span class="logo-mark">N</span><span id="footerStoreName">CASA NOVA</span></a><span>© <span id="year"></span> <span id="footerName">Casa Nova</span>. Todos los derechos reservados.</span><span>Diseñado para comprar fácil.</span></footer>
 <div class="overlay hidden" id="overlay"></div>
@@ -42,4 +91,5 @@
 <script src="assets/products.js"></script>
 <script src="assets/config.js"></script>
 <script src="assets/app.js"></script>
+<script src="crud.js"></script>
 </body></html>
